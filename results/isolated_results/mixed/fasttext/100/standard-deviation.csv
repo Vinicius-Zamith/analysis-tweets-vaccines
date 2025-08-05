@@ -1,0 +1,2 @@
+vectorizer,dimensions,classifier,round,vector_time (s),train_time (s),accuracy,precision,recall,f1
+Pt-BR_FastText,100,mixed,all,0.46701652834099294,2.715802659876172,0.0016120587822998666,0.04475094772603147,0.022632106525082376,0.03447614270491682

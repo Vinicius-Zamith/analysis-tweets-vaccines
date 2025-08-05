@@ -1,0 +1,2 @@
+vectorizer,dimensions,classifier,round,vector_time (s),train_time (s),accuracy,precision,recall,f1
+Pt-BR_Word2Vec,50,mixed,all,17.558558945902043,83.16720111239992,0.7277544426494346,0.438221307503348,0.4305298600541425,0.4028054928716115

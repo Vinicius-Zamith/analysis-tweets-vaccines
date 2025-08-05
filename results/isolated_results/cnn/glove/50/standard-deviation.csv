@@ -1,0 +1,2 @@
+vectorizer,dimensions,classifier,round,vector_time (s),train_time (s),accuracy,precision,recall,f1
+Pt-BR_GloVe,50,cnn,all,2.359697386414181,3.2934987615792126,0.002405945418277755,0.033166623242359014,0.01456890891543956,0.021977890363544257
